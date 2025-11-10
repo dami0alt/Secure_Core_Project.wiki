@@ -1,4 +1,5 @@
-# Propiedades:
+# SWLauchForm
+## Propiedades:
 
 **'*'** = obligatorio
 
@@ -11,5 +12,5 @@
 > Nota: Los campos que no son obligatorios tomarán por defecto los valores del "`parent`" que hereden(ejemp. panel, contaiener, form, flowLayoutPanel)
 Todas las propiedades deberá de insertarse dentro de la DB > Tabla: UserOptions como nuevo registro o modificar los existentes. Posterior a esto, se hará una query de esta tabla en el frmMain para poder hacer la validacion de AccessLevel y luego asignar las propiedades al controlo
 
-# Eventos:
+## Eventos:
 pendiente :d
